@@ -2,7 +2,7 @@
 * 3 routes:  / for initialization  /home for HomeComponent  /search for SearchComponent /status  StatusComponent.  
     * Hai to set up skeleton. [DONE]
     * Ian - HomeComponent
-    * Ankita StatusComponent
+    * Ankita - StatusComponent
 * if going to '**' should go to app component. 
     * At app component, if the user has the address and password parameter, store values, test by retrieving status. 
         * Redirect to /status if successful
