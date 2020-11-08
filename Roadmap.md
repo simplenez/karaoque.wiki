@@ -1,4 +1,6 @@
 * Ian starts a slack workspace to share 
+***
+
 * 3 routes:  / for initialization  /home for HomeComponent  /search for SearchComponent /status  StatusComponent.  
     * Hai to set up skeleton. [DONE]
     * Ian - HomeComponent
