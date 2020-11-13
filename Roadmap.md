@@ -12,3 +12,5 @@
             * When they submit, validate.  If successful, go to /status or stay at home?
         * If initialized, show QR code
     * ~~Hai - initialization and routes~~
+* Hai to look into indexing and searching with flexsearch.js
+   * https://github.com/nextapps-de/flexsearch
